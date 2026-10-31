@@ -16,3 +16,4 @@ temp_interactive_push.bat
 
 # Node modules
 node_modules/
+config.bat
